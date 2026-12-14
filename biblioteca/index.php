@@ -4,7 +4,6 @@ require_once __DIR__ . '/vendor/autoload.php';
 
 use App\Data\DataGenerator;
 use App\Exceptions\MaterialNoDisponibleException;
-use Exception;
 
 //iniciem la sessió
 session_start();
